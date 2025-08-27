@@ -1,0 +1,16 @@
+# Dataset root directory relative to the yolov5 directory
+path: datasets/xView_custom
+
+# Train/val/test sets: specify directories, *.txt files, or lists
+train: images/train
+val: images/val
+#test: # Optional path to test images
+
+# Classes (example using 80 COCO classes)
+names:
+    0: Fixed-wing Aircraft
+    1: Small Aircraft 
+    2: Passenger/Cargo Plane
+    3: Helicopter
+    4: Aircraft Hangar
+    5: Helipad
