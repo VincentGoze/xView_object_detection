@@ -2,7 +2,7 @@
 
 The dataset is the [xView dataset](https://xviewdataset.org/#dataset). It consists of several satellite images like this one:
 
-![example xView image](images/1.tif)
+![example xView image](images/1.jpg)
 
 The goal is to detect and identify objects of the following classes: Fixed-wing Aircraft, Small Aircraft, Passenger/Cargo Plane, Helicopter, Aircraft Hangar and Helipad.
 
